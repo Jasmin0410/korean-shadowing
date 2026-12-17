@@ -15,10 +15,8 @@
   --shadow-md: 0 2px 10px rgb(0 0 0 / 0.08);
   --shadow-lg: 0 8px 30px rgb(0 0 0 / 0.1);
   --shadow-tip: 0 10px 36px rgb(0 0 0 / 0.16);
-  --font-display: 'Noto Serif KR Variable', 'Noto Serif KR', 'Songti TC', serif;
-  --font-body:
-    'Noto Sans KR Variable', 'Noto Sans TC Variable', 'PingFang TC', 'Microsoft JhengHei',
-    system-ui, sans-serif;
+  --font-display: 'Noto Serif KR', 'Songti TC', 'PMingLiU', serif;
+  --font-body: 'Noto Sans KR Variable', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {

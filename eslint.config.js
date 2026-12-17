@@ -28,7 +28,7 @@ export default [
 
   // 測試與設定檔（Node）
   {
-    files: ['test/**/*.mjs', '*.config.js'],
+    files: ['{test,scripts}/**/*.mjs', '*.config.js'],
     languageOptions: { ecmaVersion: 'latest', sourceType: 'module', globals: globals.node },
     rules: js.configs.recommended.rules,
   },

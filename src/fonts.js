@@ -1,4 +1,4 @@
-// 字型全部自己打包（不連 Google Fonts）；可變字重，瀏覽器只下載畫面上用到的字
-import '@fontsource-variable/noto-sans-kr';
-import '@fontsource-variable/noto-sans-tc';
-import '@fontsource-variable/noto-serif-kr';
+// 字型全部自己打包（不連 Google Fonts），而且只留用得到的切片：
+// 韓文內文 Noto Sans KR（可變字重）、標題 Noto Serif KR（粗體）。
+// 中文用系統的繁體中文字型。詳見 scripts/fonts.mjs。
+import './fonts.css';
