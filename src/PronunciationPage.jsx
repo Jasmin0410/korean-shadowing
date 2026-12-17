@@ -55,6 +55,12 @@ export default function PronunciationPage() {
     document.title = `${t('pronGuide')} · Korean Shadowing`;
   }, [t]);
 
+  // 內容是 JS 畫出來的，瀏覽器載入時找不到 #nasal 這類錨點；畫好之後自己捲過去一次
+  useEffect(() => {
+    const id = decodeURIComponent(window.location.hash.slice(1));
+    if (id) document.getElementById(id)?.scrollIntoView();
+  }, []);
+
   return (
     <div className="guide-shell">
       <header className="top">
