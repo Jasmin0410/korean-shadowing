@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- G（F＋影子）：會播放的 읽，後面跟著灰色影子 = 閱讀＋朗讀＋跟讀 -->
+  <rect width="64" height="64" rx="14" fill="#111"/>
+  <g transform="translate(3 2)">
+    <circle cx="22" cy="21" r="10.5" fill="#5c5c5c"/>
+    <g fill="none" stroke="#5c5c5c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M44 11V33"/><path d="M13 39H29V45.5H13V52H29"/><path d="M35 39H48V53"/></g>
+  </g>
+  <g transform="translate(-0.5 -1.5)">
+    <circle cx="22" cy="21" r="10.5" fill="#fff"/>
+    <path d="M19 15.5v11l9-5.5z" fill="#111"/>
+    <g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M44 11V33"/><path d="M13 39H29V45.5H13V52H29"/><path d="M35 39H48V53"/></g>
+  </g>
+</svg>
