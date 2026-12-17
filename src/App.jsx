@@ -3,6 +3,7 @@ import ArticleEditor from './components/ArticleEditor.jsx';
 import ArticleList from './components/ArticleList.jsx';
 import BackupDialog from './components/BackupDialog.jsx';
 import HelpDialog from './components/HelpDialog.jsx';
+import InstallButton from './components/InstallButton.jsx';
 import Controls from './components/Controls.jsx';
 import { HelpIcon, ListIcon } from './components/Icons.jsx';
 import Reader from './components/Reader.jsx';
@@ -130,10 +131,11 @@ export default function App() {
             width="32"
             height="32"
           />
-          Korean Shadowing
+          <span className="brand-text">Korean Shadowing</span>
         </h1>
         <div className="top-actions">
           <LangToggle />
+          <InstallButton />
           <button
             type="button"
             className="icon-btn"
@@ -149,8 +151,9 @@ export default function App() {
             className="btn ghost only-narrow"
             onClick={() => setListOpen((v) => !v)}
             aria-expanded={listOpen}
+            aria-label={t('articles')}
           >
-            <ListIcon width={16} height={16} /> {t('articles')}
+            <ListIcon width={16} height={16} /> <span className="btn-label">{t('articles')}</span>
           </button>
         </div>
       </header>

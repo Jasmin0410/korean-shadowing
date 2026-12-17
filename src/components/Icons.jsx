@@ -13,6 +13,20 @@ const base = {
   focusable: false,
 };
 
+export const InstallIcon = (p) => (
+  <svg {...base} {...p}>
+    <rect x="6" y="2.5" width="12" height="19" rx="2.5" />
+    <path d="M12 7.5v7" />
+    <path d="M9 11.5l3 3 3-3" />
+  </svg>
+);
+export const ShareIcon = (p) => (
+  <svg {...base} {...p}>
+    <path d="M12 3v12" />
+    <path d="M8 7l4-4 4 4" />
+    <path d="M7 11H5.5v9.5h13V11H17" />
+  </svg>
+);
 export const PlayIcon = (p) => (
   <svg {...base} {...p}>
     <path d="M7 4.5v15l12-7.5z" fill="currentColor" stroke="none" />

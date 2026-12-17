@@ -154,6 +154,20 @@ const en = {
   copy: 'Copy',
   madeBy: 'Made by {name}',
 
+  // 加到主畫面
+  installMobile: 'Add to Home Screen',
+  installDesktop: 'Install app',
+  installWhy:
+    'Open Korean Shadowing from your home screen like an app — full screen, one tap away. On iPhone, your articles also won’t be cleared after 7 days without a visit.',
+  installIos1: 'Tap the Share button {share}. In newer Safari it may be inside the “⋯” menu.',
+  installIos2: 'Scroll down and tap “Add to Home Screen”.',
+  installIos3: 'Tap “Add” in the top-right corner.',
+  installAndroid1: 'Open the browser menu (⋮ in the top-right corner).',
+  installAndroid2: 'Tap “Add to Home screen” or “Install app”.',
+  installAndroid3: 'Confirm, and the icon appears on your home screen.',
+  installInApp:
+    'You’re in an app’s built-in browser (such as LINE or Instagram), which can’t add pages to the home screen. Open the menu, choose “Open in browser” (Safari or Chrome), then tap this button again.',
+
   // 發音規則說明頁
   pronGuide: 'Korean pronunciation rules',
   backToReader: 'Back to the reader',
@@ -187,7 +201,7 @@ const en = {
       p: [
         'Only in this browser on this device (browser local storage). Nothing is uploaded, and there is no account — so articles won’t appear on your other devices or in other browsers.',
         'Clearing browsing data, using private/incognito mode, or the browser freeing up space can delete them. Safari may also clear a site’s data if you haven’t visited for about 7 days.',
-        'On iPhone/iPad, tap Share → “Add to Home Screen” and open the site from there: it then runs like an app, and its data isn’t cleared after 7 days. The site also asks the browser not to clear its data automatically (the browser decides).',
+        'On a phone, use the “Add to Home Screen” button at the top of the page (on iPhone/iPad: Share → “Add to Home Screen”) and open the site from there: it then runs like an app, and its data isn’t cleared after 7 days. The site also asks the browser not to clear its data automatically (the browser decides).',
         'To keep your articles safe, use “Backup / restore” in the sidebar and store the copied text somewhere else (notes app, email, cloud drive).',
       ],
     },
@@ -387,6 +401,19 @@ const zh = {
   copy: '複製',
   madeBy: '由 {name} 製作',
 
+  installMobile: '加到主畫面',
+  installDesktop: '安裝 App',
+  installWhy:
+    '加到主畫面後，就能像 App 一樣從主畫面一鍵打開，而且是全螢幕。在 iPhone 上，文章也不會因為 7 天沒造訪而被清掉。',
+  installIos1: '點「分享」按鈕 {share}。新版 Safari 可能要先點「⋯」才會看到。',
+  installIos2: '往下滑，點「加入主畫面」。',
+  installIos3: '點右上角的「新增」。',
+  installAndroid1: '點瀏覽器右上角的選單（⋮）。',
+  installAndroid2: '點「加到主畫面」或「安裝應用程式」。',
+  installAndroid3: '確認後，主畫面就會出現圖示。',
+  installInApp:
+    '你現在是在 App 內建的瀏覽器（例如 LINE、Instagram），沒辦法加到主畫面。請先點選單，選「用瀏覽器開啟」（Safari 或 Chrome），再按一次這個按鈕。',
+
   pronGuide: '韓文發音規則',
   backToReader: '回到朗讀',
   contents: '目錄',
@@ -418,7 +445,7 @@ const zh = {
       p: [
         '只存在這台裝置的這個瀏覽器裡（瀏覽器的本機儲存空間），不會上傳到任何地方，也沒有帳號，所以換裝置或換瀏覽器都看不到。',
         '清除瀏覽資料、使用無痕模式，或瀏覽器自動清理空間時，文章可能會被刪除。Safari 在大約 7 天沒有造訪網站時，也可能清掉網站資料。',
-        '在 iPhone／iPad 上，點「分享」→「加入主畫面」，之後從主畫面開啟，就會像 App 一樣執行，資料不會因為 7 天沒造訪被清掉。網站也會請瀏覽器不要自動清理資料（是否同意由瀏覽器決定）。',
+        '在手機上，可以按頁面上方的「加到主畫面」按鈕（iPhone／iPad 是點「分享」→「加入主畫面」），之後從主畫面開啟，就會像 App 一樣執行，資料不會因為 7 天沒造訪被清掉。網站也會請瀏覽器不要自動清理資料（是否同意由瀏覽器決定）。',
         '重要的文章請用左側的「備份／還原文章」複製一份，另外存在記事本、Email 或雲端硬碟。',
       ],
     },

@@ -7,7 +7,7 @@ export default function HelpDialog({ onClose }) {
   const closeRef = useRef(null);
 
   useEffect(() => {
-    closeRef.current?.focus();
+    closeRef.current?.focus({ preventScroll: true }); // 不要因為聚焦在底部的按鈕而捲到最下面
     const onKey = (e) => e.key === 'Escape' && onClose();
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);

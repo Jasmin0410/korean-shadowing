@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "test": "node test/splitSentences.test.mjs && node test/pronounce.test.mjs && node test/shadow.test.mjs && node test/article.test.mjs && node test/backupReminder.test.mjs && node test/pronunciationGuide.test.mjs",
+    "test": "node test/splitSentences.test.mjs && node test/pronounce.test.mjs && node test/shadow.test.mjs && node test/article.test.mjs && node test/backupReminder.test.mjs && node test/pronunciationGuide.test.mjs && node test/installPlatform.test.mjs",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "format": "prettier --write .",

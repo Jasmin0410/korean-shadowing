@@ -1217,3 +1217,119 @@ h2 {
     margin-top: -4px;
   }
 }
+
+/* 加到主畫面 */
+.dialog.install {
+  max-width: 440px;
+}
+.install-steps {
+  margin: 12px 0 0;
+  padding-left: 1.4em;
+  display: grid;
+  gap: 8px;
+}
+.install-steps li {
+  line-height: 1.6;
+}
+.inline-icon {
+  display: inline-block;
+  vertical-align: -3px;
+  margin: 0 2px;
+}
+
+/* 手機（窄螢幕） */
+@media (max-width: 560px) {
+  .shell {
+    padding: 0 12px 16px;
+  }
+  .top {
+    padding: 12px 0 8px;
+    gap: 8px;
+  }
+  .top-actions {
+    gap: 2px;
+  }
+  .top-actions .icon-btn {
+    width: 36px;
+    height: 36px;
+  }
+  .lang-toggle button {
+    padding: 3px 8px;
+    min-width: 30px;
+  }
+  /* 頁首只留圖示，名稱留給螢幕報讀器 */
+  .shell .brand-text {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .btn-label {
+    display: none;
+  }
+  .top-actions .only-narrow {
+    padding: 8px 10px;
+  }
+  .guide-shell .brand {
+    font-size: 1.05rem;
+    white-space: nowrap;
+  }
+  /* 播放列：放不下時換行，不要被切掉 */
+  .player {
+    padding: 10px 12px;
+    border-radius: 16px;
+  }
+  .player-main {
+    gap: 10px;
+  }
+  .progress {
+    flex: 1 1 100px;
+    min-width: 100px;
+  }
+  /* 設定展開時不要把整個畫面蓋住：設定區自己捲動 */
+  .settings {
+    max-height: 42vh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  /* 第二列：跟讀、語速、設定排成一行，設定靠右；真的放不下（320px）才換行 */
+  .tools {
+    flex: 1 1 100%;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 6px 5px;
+  }
+  .tools > .icon-btn {
+    margin-left: auto;
+    width: 36px;
+    height: 36px;
+  }
+  .rates {
+    gap: 2px;
+  }
+  .chip {
+    padding: 3px 5px;
+    font-size: 0.78rem;
+  }
+  .shadow-btn {
+    padding: 4px 8px 4px 6px;
+    gap: 4px;
+    font-size: 0.8rem;
+  }
+  .reader-actions {
+    flex-wrap: wrap;
+  }
+  .reader-actions .btn {
+    padding: 6px 10px;
+    font-size: 0.9rem;
+  }
+  /* iPhone Safari 在輸入框字小於 16px 時會自動放大畫面 */
+  input,
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+}
